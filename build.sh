@@ -34,4 +34,7 @@ else
 fi
 
 set -e
+bitbake -c clean aesd-assignments
+bitbake -c compile aesd-assignments
+bitbake aesd-assignments
 bitbake core-image-aesd
